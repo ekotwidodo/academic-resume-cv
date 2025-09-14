@@ -1,0 +1,31 @@
+% Custom Commands Package for Academic CV Template
+% File: cv_commands.sty
+% Description: Additional commands that complement moderncv
+% Version: 2.0 - ModernCV Compatible
+
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{styles/cv_commands}[2024/01/01 CV Commands Package - ModernCV Compatible]
+
+% Required packages
+\RequirePackage{tabularx}
+\RequirePackage{array}
+
+% Custom command for skill items (compatible with moderncv)
+\newcommand{\skillitem}[2]{
+    \cvitem{\textbf{#1}}{#2}
+}
+
+% Custom command for publication items
+\newcommand{\pubitem}[1]{
+    \cvlistitem{#1}
+}
+
+% Command for simple two-column entries
+\newcommand{\cvsimpleentry}[2]{
+    \cvitem{\textbf{#1}}{#2}
+}
+
+% Command for date ranges
+\newcommand{\daterange}[2]{#1 -- #2}
+
+\endinput

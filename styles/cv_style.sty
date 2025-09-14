@@ -1,0 +1,38 @@
+% CV Style Package
+% This file contains the main styling configurations for the CV template
+% File: cv_style.sty
+% Version: 1.0
+% Date: 2024
+
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{styles/cv_style}[2024/01/01 CV Style Main Package]
+
+% Basic document setup packages
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern}
+\RequirePackage[margin=2cm]{geometry}
+\RequirePackage{enumitem}
+\RequirePackage{parskip}
+\RequirePackage{hyperref}
+\RequirePackage{multicol}
+
+% Note: cv_colors, cv_commands, and cv_sections are loaded by main.sty
+% to avoid duplicate loading
+
+% Hyperlink configuration (uses colors from cv_colors)
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primarycolor,
+    urlcolor=primarycolor,
+    citecolor=primarycolor
+}
+
+% Remove page numbering
+\pagestyle{empty}
+
+% List styling
+\setlist[itemize]{leftmargin=*,noitemsep,topsep=0pt}
+\setlist[enumerate]{leftmargin=*,noitemsep,topsep=0pt}
+
+\endinput

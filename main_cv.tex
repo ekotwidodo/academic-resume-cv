@@ -1,0 +1,35 @@
+% Academic CV Template
+% Main LaTeX file for academic curriculum vitae
+% Version: 1.0
+% Date: 2024
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% Choose moderncv theme and color
+\moderncvstyle{classic} % style options: 'casual', 'classic', 'banking', 'oldstyle', 'fancy'
+\moderncvcolor{blue}    % color options: 'blue', 'orange', 'green', 'red', 'purple', 'grey', 'black'
+
+% Load main style file
+\usepackage{main}
+
+% Personal information
+\input{sections/header}
+
+\begin{document}
+
+% Make title
+\makecvtitle
+
+% Include sections
+\input{sections/summary}
+\input{sections/education}
+\input{sections/experience}
+\input{sections/publications}
+\input{sections/teaching}
+\input{sections/awards}
+\input{sections/skills}
+\input{sections/service}
+\input{sections/presentations}
+\input{sections/references}
+
+\end{document}
