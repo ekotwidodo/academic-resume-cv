@@ -9,6 +9,13 @@
 \moderncvstyle{classic} % style options: 'casual', 'classic', 'banking', 'oldstyle', 'fancy'
 \moderncvcolor{blue}    % color options: 'blue', 'orange', 'green', 'red', 'purple', 'grey', 'black'
 
+% Package for last page reference
+\usepackage{lastpage}
+
+% Enable page numbering
+% \nopagenumbers{} % Remove this line to enable page numbers
+\rfoot{\addressfont\itshape\textcolor{gray}{Page \thepage\ of \pageref{LastPage}}} % Custom page numbering with total pages
+
 % Load main style file
 \usepackage{main}
 
@@ -17,8 +24,13 @@
 
 \begin{document}
 
+% Add "Updated at" information in top right corner (above header)
+\hfill\textcolor{gray}{\textit{\small Updated: \today}}
+\vspace{0.3cm}
+
 % Make title
 \makecvtitle
+\vspace{-0.5cm}
 
 % Include sections
 \input{sections/summary}
@@ -27,9 +39,9 @@
 \input{sections/publications}
 \input{sections/teaching}
 \input{sections/awards}
-\input{sections/skills}
 \input{sections/service}
-\input{sections/presentations}
+\input{sections/skills}
+% \input{sections/presentations}
 \input{sections/references}
 
 \end{document}

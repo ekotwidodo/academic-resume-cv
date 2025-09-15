@@ -1,16 +1,42 @@
-% Main Style Package for Academic CV Template
+% Main style package for Academic CV Template
 % File: main.sty
-% Description: Main style file that loads all CV components
-% Version: 1.0
-% Date: 2024
+% Description: Main style definitions and package imports
 
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{main}[2024/01/01 Academic CV Main Style Package]
+\ProvidesPackage{main}[2024/01/01 Main CV Style Package]
 
-% Load all style components
-\usepackage{styles/cv_style}
-\usepackage{styles/cv_colors}
-\usepackage{styles/cv_commands}
-\usepackage{styles/cv_sections}
+% Required packages
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{lmodern}
+\RequirePackage{geometry}
+\RequirePackage{hyperref}
+\RequirePackage{xcolor}
+\RequirePackage{fontawesome5}
+\RequirePackage{ifthen}
+\RequirePackage{microtype}
+\RequirePackage{multicol}
+
+% Page geometry
+\geometry{
+  a4paper,
+  left=2cm,
+  right=2cm,
+  top=1.5cm,
+  bottom=2cm
+}
+
+% Hyperref setup
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  urlcolor=blue,
+  citecolor=blue
+}
+
+% Load custom styles
+\RequirePackage{styles/cv_colors}
+\RequirePackage{styles/cv_commands}
+\RequirePackage{styles/cv_sections}
 
 \endinput
